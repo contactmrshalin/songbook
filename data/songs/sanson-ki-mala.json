@@ -1,0 +1,123 @@
+{
+  "id": "sanson-ki-mala",
+  "title": "Sanson Ki Mala",
+  "export": true,
+  "info": [
+    "Film/Artist: Mirzapur",
+    "Scale: G# BASS/MIDDLE"
+  ],
+  "thumbnail": "images/sanson-ki-mala.jpg",
+  "background": "images/sanson-ki-mala.jpg",
+  "sections": [
+    {
+      "name": "STHAYI",
+      "lines": [
+        {
+          "lyrics": "Preetam ka kuch",
+          "indian": "Ni Ni Ni Sa' Ga' Re' Re':"
+        },
+        {
+          "lyrics": "Dosh nahin hai",
+          "indian": "Sa': Dha Ni Ma: Dha:"
+        },
+        {
+          "lyrics": "Woh toh hai nirdosh",
+          "indian": "Re: Ma Dha Re': Sa' Dha Ni:"
+        },
+        {
+          "lyrics": "Preetam ka kuch",
+          "indian": "Ni Ni Ni Sa' Ga' Re' Re':"
+        },
+        {
+          "lyrics": "Dosh nahin hai",
+          "indian": "Sa': Dha Ni Ma: Dha:"
+        },
+        {
+          "lyrics": "Woh toh hai nirdosh",
+          "indian": "Re: Ma Dha Re': Sa' Dha Ni:"
+        },
+        {
+          "lyrics": "Apne aap se baatein karke",
+          "indian": "Ga Ga Pa: Sa': Sa' Sa' Sa': Sa': Sa': Sa'"
+        },
+        {
+          "lyrics": "Ho gayi main badnaam",
+          "indian": "Sa': Re': Ni: Dha Pa Ni:"
+        },
+        {
+          "lyrics": "Saanson ki mala pe",
+          "indian": "Ga: Ma: Pa Ma: Pa: Ma Ga:"
+        },
+        {
+          "lyrics": "Saanson ki mala pe",
+          "indian": "Ga: Ma: Pa Ma: Pa: Ma Ga:"
+        },
+        {
+          "lyrics": "Saanson ki mala pe simrun main",
+          "indian": "Ga: Ma: Pa Ma: Pa: Ma Ga Ga: Ma Dha Ma:"
+        },
+        {
+          "lyrics": "Pi ka naam aa aa aaa",
+          "indian": "Re: Re Sa Ga: .M Pa Ma:"
+        },
+        {
+          "lyrics": "Saanson ki mala pe simrun main",
+          "indian": "Ga: Ma: Pa Ma: Pa: Ma Ga Ga: Dha Ni Ma:"
+        },
+        {
+          "lyrics": "Pi ii ii ka naam",
+          "indian": "Dha Ni Sa': Ni Dha Ni: .D"
+        },
+        {
+          "lyrics": "Saanson ki mala pe",
+          "indian": "Ga: Ma: Pa Ma: Pa: Ma Ga"
+        },
+        {
+          "lyrics": "Prem ke rang mein",
+          "indian": "Ni Ni Ni Sa' Ga' Re':"
+        },
+        {
+          "lyrics": "Aisi doobi",
+          "indian": "Sa': Dha Ni Ma: Dha:"
+        },
+        {
+          "lyrics": "Ban gaya ek hi roop",
+          "indian": "Re: Ma Dha Re': Sa' Dha Ni:"
+        },
+        {
+          "lyrics": "Apne man ki main jaanun",
+          "indian": "Ga Ga Pa: Sa': Sa': Sa': Sa': Sa'"
+        },
+        {
+          "lyrics": "Aur pi ke man ki shyam",
+          "indian": "Sa': Sa': Re': Ni: Dha Pa Ni: ."
+        },
+        {
+          "lyrics": "Aa aa aa aa aam",
+          "indian": "Ni Dha Pa Ma Ga"
+        },
+        {
+          "lyrics": "Saanson ki mala pe",
+          "indian": "Ga: Ma: Pa Ma: Pa: Ma Ga:"
+        },
+        {
+          "lyrics": "Saanson ki mala pe",
+          "indian": "Ga: Ma: Pa Ma: Pa: Ma Ga:"
+        },
+        {
+          "lyrics": "Saanson ki mala pe simrun main",
+          "indian": "Ga: Ma: Pa Ma: Pa: Ma Ga Ga: Ma Dha Ma"
+        },
+        {
+          "lyrics": "Simrun main simrun main",
+          "indian": "Ga: Ma Dha Ma Ga: Ma Dha Ma:"
+        },
+        {
+          "lyrics": "Pi ka naam",
+          "indian": "Re: Re Sa Ga: ."
+        }
+      ]
+    }
+  ],
+  "musicxml": "musicxml/sanson-ki-mala.musicxml"
+}
