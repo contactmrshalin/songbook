@@ -1,0 +1,134 @@
+{
+  "id": "maa",
+  "title": "Maa",
+  "export": true,
+  "info": [
+    "Film/Artist: Taare Zameen Par",
+    "Scale: C MAJOR",
+    "Source: https://www.notationsworld.com/maa-taare-zameen-par-sargam-and-flute-notes.html",
+    "Singer: Shankar Mahadevan",
+    "Music: Shankar–Ehsaan–Loy",
+    "Lyrics: Prasoon Joshi"
+  ],
+  "thumbnail": "images/maa.jpg",
+  "background": "images/maa.jpg",
+  "sections": [
+    {
+      "name": "STHAYI",
+      "lines": [
+        {
+          "lyrics": "Mainn kabhi batlaa taa nahi",
+          "indian": "Ga Pa Pa ma Pa Pa Dha Pa ma Pa Pa"
+        },
+        {
+          "lyrics": "Par andheere se dartaa hu main maa",
+          "indian": "Ni Ni Ni Ni Sa' Ni Dha Dha ma Pa Pa"
+        },
+        {
+          "lyrics": "Yun to main dikhlaa taa nahi",
+          "indian": "Ga Pa Pa ma Pa Pa Dha Pa ma Pa Pa"
+        },
+        {
+          "lyrics": "Tere parwah kartaa hun main maa",
+          "indian": "Ni Ni Ni Ni Sa' Ni Dha Dha ma Pa Pa"
+        },
+        {
+          "lyrics": "Tujhe sab hain pataa haina maa",
+          "indian": "Pa Pa Dha Dha Sa' Sa' Sa' Re' Ni Sa' Sa"
+        },
+        {
+          "lyrics": "Tujhe sab hain pataa meri maa",
+          "indian": "Pa Pa Dha Dha Sa' Sa' Sa' Re': . Ni Sa' Sa"
+        },
+        {
+          "lyrics": "Bheed main yuun naa chhodo mujhee",
+          "indian": "Ga Pa Pa ma Pa Pa Dha Pa ma Pa Pa"
+        },
+        {
+          "lyrics": "Ghar laaut kai bhii aana paau maa",
+          "indian": "Ni Ni Ni Ni Sa' Ni Dha Dha ma Pa Pa"
+        },
+        {
+          "lyrics": "Bhejnaa itnaa doodh mujhko tuu",
+          "indian": "Ga Pa Pa ma Pa Pa Dha Pa ma Pa Pa"
+        },
+        {
+          "lyrics": "Yaad bhi tujhkoo aana paau maa",
+          "indian": "Ni Ni Ni Ni Sa' Ni Dha Dha ma Pa Pa"
+        },
+        {
+          "lyrics": "Kyaa itna buraa hun main maa",
+          "indian": "Pa: Dha Dha Sa' Sa' Sa' Re' Ni Sa' Sa'"
+        },
+        {
+          "lyrics": "Kyaa itna buraa merii maa",
+          "indian": "Pa: Dha Dha Sa' Sa' Sa' Re': . Ni Sa' Sa'"
+        },
+        {
+          "lyrics": "Jab bhii kabhi papaa mujhe",
+          "indian": "Sa' Re' Re' Sa' Sa': Re' Ga' Ga' Re' Re'"
+        },
+        {
+          "lyrics": "Zoor zoor seee",
+          "indian": "Sa' Re' Re' Sa' Sa': Dha(k)."
+        },
+        {
+          "lyrics": "Jhulaa jhulaaa tee hain maaa",
+          "indian": "Dha(k) Sa' Re' Re' G'(K) Re' Sa' Re' Re' Ga'"
+        },
+        {
+          "lyrics": "Merii nazar dhudhee tujhee",
+          "indian": "Sa' Re' Re' Sa' Sa' Re' Ga' ma' Ga' Re' Re':"
+        },
+        {
+          "lyrics": "Sochun yaahi",
+          "indian": "Sa' Re' Re' Sa' Sa' Re' Sa' Re' S'.N(K).D(K)."
+        },
+        {
+          "lyrics": "Tu aake thaa meegi maa",
+          "indian": "Dha(k) Sa' Re' Re' G'(K) Sa' Re' Sa' Sa':"
+        },
+        {
+          "lyrics": "Unase main yeh kehtaa nahii",
+          "indian": "Ga Pa Pa ma Pa Pa Dha Pa ma Pa Pa"
+        },
+        {
+          "lyrics": "Par main seham jaataa hun main maa",
+          "indian": "Ni Ni Ni Ni Sa' Ni Dha Dha ma Pa Pa"
+        },
+        {
+          "lyrics": "Chehree parr aane deeta nahi",
+          "indian": "Ga Pa Pa ma Pa Pa Dha Pa ma Pa Pa"
+        },
+        {
+          "lyrics": "Dil hi dil mein hi ghabraata hun maa",
+          "indian": "Ni Ni Ni Ni Sa' Ni Dha Dha ma Pa Pa"
+        },
+        {
+          "lyrics": "Tujhe sab hain pataa haina maa",
+          "indian": "Pa Pa Dha Dha Sa' Sa' Sa' Re' Ni Sa' Sa"
+        },
+        {
+          "lyrics": "Tujhe sab hain pataa meri maa",
+          "indian": "Pa Pa Dha Dha Sa' Sa' Sa' Re': . Ni Sa' Sa"
+        },
+        {
+          "lyrics": "REPEAT 1st STANZA",
+          "indian": ""
+        }
+      ]
+    }
+  ],
+  "description": "This poignant ballad from 'Taare Zameen Par' is a heart-wrenching ode to a mother's unconditional love and a child's profound longing for her presence. Sung with immense emotion by Shankar Mahadevan, its simple yet powerful melody perfectly captures the innocence and vulnerability of a child grappling with separation. The song's arrangement, featuring gentle strings and a soaring vocal, builds an atmosphere of tender melancholy that resonates deeply with listeners.",
+  "trivia": [
+    "The song 'Maa' is widely considered one of the most emotionally impactful songs in Indian cinema, often bringing listeners to tears due to its raw portrayal of a child's pain and love.",
+    "Lyricist Prasoon Joshi won the National Film Award for Best Lyrics and the Filmfare Award for Best Lyricist for 'Maa', acknowledging the profound depth and simplicity of his words.",
+    "Shankar Mahadevan's rendition is often praised for its perfect blend of classical training and heartfelt emotion, making the song incredibly relatable and moving.",
+    "The song plays a crucial role in the film's narrative, articulating the inner turmoil and loneliness of Ishaan Awasthi, the dyslexic protagonist, after being sent away to boarding school."
+  ],
+  "meaning": {
+    "coreTheme": "The core theme of 'Maa' is the profound, unbreakable bond between a child and their mother, and the intense pain of separation. It expresses the child's yearning for maternal comfort, understanding, and unconditional love, particularly when feeling lost or misunderstood. In the context of the film, it embodies Ishaan's desperate cry for his mother amidst his struggles at a new school.",
+    "lyricSymbolism": "Prasoon Joshi's lyrics are rich with simple yet powerful metaphors. Phrases like 'Tujhe sab hai pata, meri maa' (You know everything, my mother) symbolize the mother as the ultimate confidante and source of understanding. The imagery of a child's small world revolving around the mother ('Meri duniya hai tujhme kahin') beautifully conveys the central role she plays in their existence, while 'Jab chot kabhi lag jaati thi, toh aankh teri bhar aati thi' (When I used to get hurt, your eyes would well up) highlights the empathetic and protective nature of a mother's love."
+  },
+  "musicxml": "musicxml/maa.musicxml"
+}
