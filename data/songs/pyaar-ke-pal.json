@@ -5,10 +5,13 @@
   "info": [
     "Film/Artist: K.K.",
     "Scale: E MAJOR",
-    "Source: https://www.notationsworld.com/pyaar-ke-pal-k-k-sargam-and-flute-notes.html"
+    "Source: https://www.notationsworld.com/pyaar-ke-pal-k-k-sargam-and-flute-notes.html",
+    "Singer: K.K.",
+    "Music: Leslie Lewis",
+    "Lyrics: Mehboob"
   ],
-  "thumbnail": "images/pyaar-ke-pal.png",
-  "background": "images/pyaar-ke-pal.png",
+  "thumbnail": "images/pyaar-ke-pal.jpg",
+  "background": "images/pyaar-ke-pal.jpg",
   "sections": [
     {
       "name": "STHAYI",
@@ -39,7 +42,7 @@
         },
         {
           "lyrics": "Kal mil jayein to hogii",
-          "indian": "Sa': . Ni Sa' Re': Pa: .Dha Ni Sa' ma"
+          "indian": "Sa': . Ni Sa' Re': Pa: .D Ni Sa' ma"
         },
         {
           "lyrics": "Khushnaseebii",
@@ -71,7 +74,7 @@
         },
         {
           "lyrics": "Kal mil jayein to hogii",
-          "indian": "Sa': . Ni Sa' Re': Pa: .Dha Ni Sa' ma"
+          "indian": "Sa': . Ni Sa' Re': Pa: .D Ni Sa' ma"
         },
         {
           "lyrics": "Khushnaseebii",
@@ -80,5 +83,16 @@
       ]
     }
   ],
+  "description": "An iconic anthem from the late 90s, \"Pyaar Ke Pal\" is a poignant and uplifting pop song that became synonymous with friendship, farewells, and cherishing memories. K.K.'s soulful and powerful vocals, combined with Leslie Lewis's memorable composition, created a timeless track that resonates deeply with listeners across generations. Its simple yet profound message about living in the moment and valuing relationships has cemented its place in Indian pop culture.",
+  "trivia": [
+    "\"Pyaar Ke Pal\" is the title track from K.K.'s debut solo album, 'Pal', released in 1999, which established him as a prominent voice in Indian music.",
+    "The song became an unofficial anthem for school and college farewells across India, often played during emotional graduation ceremonies.",
+    "Leslie Lewis, a renowned music producer and composer, was instrumental in shaping the sound of the 'Pal' album, bringing a fresh, contemporary pop sensibility.",
+    "Despite being a non-film song, its immense popularity rivaled that of many Bollywood hits, showcasing K.K.'s ability to connect with audiences independently of cinema."
+  ],
+  "meaning": {
+    "coreTheme": "The song's central theme revolves around the preciousness of time and the importance of cherishing every moment, especially those spent with loved ones. It's a heartfelt reflection on the transient nature of life, urging listeners to embrace joy, friendship, and love, as these 'moments of love' are what truly endure beyond the passage of time. It evokes a sense of nostalgia for shared experiences and a hopeful outlook on the lasting impact of human connections.",
+    "lyricSymbolism": "The lyrics use straightforward yet deeply evocative language. Phrases like \"Hum rahen ya na rahen kal, kal yaad aayenge ye pal\" (Whether we remain or not tomorrow, these moments will be remembered tomorrow) powerfully convey the fleeting nature of existence and the enduring power of memory. The recurring motif of 'pal' (moment) emphasizes the significance of living fully in the present. The song's strength lies in its universal appeal, using relatable imagery of shared laughter, tears, and enduring bonds that transcend specific cultural references."
+  },
   "musicxml": "musicxml/pyaar-ke-pal.musicxml"
 }
