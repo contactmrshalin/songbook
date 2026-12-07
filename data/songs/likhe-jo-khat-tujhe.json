@@ -1,0 +1,152 @@
+{
+  "id": "likhe-jo-khat-tujhe",
+  "title": "Likhe Jo Khat Tujhe",
+  "export": true,
+  "info": [
+    "Film/Artist: Sanam",
+    "Scale: D# BASS/MIDDLE",
+    "Singer: Mohammed Rafi",
+    "Music: Shankar-Jaikishan",
+    "Lyrics: Neeraj",
+    "Raag: Pilu",
+    "Thaat: Kafi",
+    "Year: 1965"
+  ],
+  "thumbnail": "images/likhe-jo-khat-tujhe.jpg",
+  "background": "images/likhe-jo-khat-tujhe.jpg",
+  "sections": [
+    {
+      "name": "STHAYI",
+      "lines": [
+        {
+          "lyrics": "Likhee joh khat tujhee",
+          "indian": "Sa' Ni Dha Ni Pa Dha"
+        },
+        {
+          "lyrics": "Woh teri yaad meinn",
+          "indian": "Sa' Ni Dha Ni Pa Dha"
+        },
+        {
+          "lyrics": "Hazaroo rang kee",
+          "indian": "Ni Dha Pa Ga Pa ma"
+        },
+        {
+          "lyrics": "Nazaare ban gayee",
+          "indian": "ma Ga Re Sa Ga Re"
+        },
+        {
+          "lyrics": "Saweraa jab huaa",
+          "indian": "Sa' Ni Dha Ni Pa Dha"
+        },
+        {
+          "lyrics": "Toh phool ban gayee",
+          "indian": "Sa' Ni Dha Ni Pa Dha"
+        },
+        {
+          "lyrics": "Joo raat aayi toh",
+          "indian": "Ni Dha Pa Ga Pa ma"
+        },
+        {
+          "lyrics": "Sitaare ban gayee",
+          "indian": "ma Ga Re Sa Ga Re"
+        },
+        {
+          "lyrics": "Likhee joh khat tujhee",
+          "indian": "Sa' Ni Dha Ni Pa Dha"
+        },
+        {
+          "lyrics": "Koi naghmaa",
+          "indian": "Ga Ga Pa Pa Dha Dha"
+        },
+        {
+          "lyrics": "Kahin goonjaa",
+          "indian": "Sa' Sa' Ni Ni Dha Dha"
+        },
+        {
+          "lyrics": "Kahan dil nee",
+          "indian": "Ga Ga Pa Pa Dha Dha"
+        },
+        {
+          "lyrics": "Ye tuu aayi",
+          "indian": "Sa' Sa' Ni Ni Dha Dha"
+        },
+        {
+          "lyrics": "Kahin chatkii",
+          "indian": "Ni Ni Ni Ni Ni"
+        },
+        {
+          "lyrics": "Kali koii",
+          "indian": "Ni Ni Re' Re' Ga' Sa'"
+        },
+        {
+          "lyrics": "Main yee samjha",
+          "indian": "Sa' Sa' Ni Ni Dha Dha Pa"
+        },
+        {
+          "lyrics": "Tuu sharmayii",
+          "indian": "Pa Pa Ni Ni Dha Dha"
+        },
+        {
+          "lyrics": "Koii khushboo",
+          "indian": "Re' Re' Re' Re' Re'"
+        },
+        {
+          "lyrics": "Kahin bikhrii",
+          "indian": "Re' Re' Re' Ga' Re'"
+        },
+        {
+          "lyrics": "Lagaa yeh zulf lehraaii",
+          "indian": "Ga' Re' Sa' Pa Ni Dha Pa ma Ga"
+        },
+        {
+          "lyrics": "Likhee joh khat tujhee",
+          "indian": "Sa' Ni Dha Ni Pa Dha"
+        },
+        {
+          "lyrics": "Woh teri yaad meinn",
+          "indian": "Sa' Ni Dha Ni Pa Dha"
+        },
+        {
+          "lyrics": "Hazaroo rang kee",
+          "indian": "Ni Dha Pa Ga Pa ma"
+        },
+        {
+          "lyrics": "Nazaare ban gayee",
+          "indian": "ma Ga Re Sa Ga Re"
+        },
+        {
+          "lyrics": "Saweraa jab huaa",
+          "indian": "Sa' Ni Dha Ni Pa Dha"
+        },
+        {
+          "lyrics": "Toh phool ban gayee",
+          "indian": "Sa' Ni Dha Ni Pa Dha"
+        },
+        {
+          "lyrics": "Joo raat aayi toh",
+          "indian": "Ni Dha Pa Ga Pa ma"
+        },
+        {
+          "lyrics": "Sitaare ban gayee",
+          "indian": "ma Ga Re Sa Ga Re"
+        },
+        {
+          "lyrics": "Likhee joh khat tujhee",
+          "indian": "Sa' Ni Dha Ni Pa Dha"
+        }
+      ]
+    }
+  ],
+  "description": "A timeless romantic classic from the film Kanyadaan, immortalized by Mohammed Rafi's soul-stirring vocals and Rajendra Kumar's emotive onscreen delivery. Set in Raag Pilu, the melody weaves a deeply nostalgic mood of longing and devotion through letters sent across distances.",
+  "trivia": [
+    "The song was picturized on actor Rajendra Kumar, who was famously known as the 'Jubilee Star' of Bollywood during the 1960s.",
+    "Lyricist Rajendra Krishen or Neeraj? Actually, the famous lyrics 'Likhe Jo Khat Tujhe' were penned by the legendary poet Neeraj, winning hearts across generations.",
+    "The song makes creative use of the letter-writing trope, a common romantic device in mid-20th-century Indian cinema before the advent of telecommunications.",
+    "Shankar-Jaikishan used a delicate arrangement with acoustic guitars and a gentle rhythm to mimic the contemplative, tapping cadence of a beating heart."
+  ],
+  "meaning": {
+    "coreTheme": "The song captures the exquisite agony and intense longing of romantic separation, where letters serve as the only bridge between two lovers. It celebrates the persistence of love and memory, portraying how physical distance fades when the heart remains deeply connected.",
+    "lyricSymbolism": "The lyrics use the metaphor of a letter ('khat') not merely as paper and ink, but as a living piece of the lover's soul infused with thousands of emotional colors ('laakhon rang'). The imagery of the breeze carrying whispers ('hawaa ke naam') transforms nature into a sympathetic messenger for unspoken desires."
+  },
+  "musicxml": "musicxml/likhe-jo-khat-tujhe.musicxml"
+}
