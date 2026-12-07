@@ -1,0 +1,164 @@
+{
+  "id": "teri-deewani",
+  "title": "Teri Deewani",
+  "export": true,
+  "info": [
+    "Film/Artist: Kailash Kher",
+    "Scale: G BASS/MIDDLE",
+    "Singer: Kailash Kher",
+    "Music: Kailash Kher, Naresh Kamath, Paresh Kamath",
+    "Lyrics: Kailash Kher",
+    "Raag: Pilu",
+    "Thaat: Kafi",
+    "Year: 2006"
+  ],
+  "thumbnail": "images/teri-deewani.jpg",
+  "background": "images/teri-deewani.jpg",
+  "sections": [
+    {
+      "name": "STHAYI",
+      "lines": [
+        {
+          "lyrics": "Tere naam se jee loon",
+          "indian": "Pa Ni Ni: Ni Ni Ni Sa' Ni Sa' Dha"
+        },
+        {
+          "lyrics": "Tere naam se mar jaaun",
+          "indian": "Dha Dha Sa': Ni Dha Pa ma Pa Dha: ."
+        },
+        {
+          "lyrics": "Tere naam se jee loon",
+          "indian": "Pa Ni Ni: Ni Ni Ni Sa' Ni Sa' Dha"
+        },
+        {
+          "lyrics": "Tere naam se mar jaaun",
+          "indian": "Dha Dha Sa': Ni Dha Pa ma Pa Dha:"
+        },
+        {
+          "lyrics": "Teri jaan ke sadke main",
+          "indian": "Pa Ni Ni: Ni Ni Ni Sa' Ni Sa' Dha"
+        },
+        {
+          "lyrics": "Kuch aisa kar jaaun",
+          "indian": "Dha Dha Sa': Ni Dha Pa ma Pa Dha:"
+        },
+        {
+          "lyrics": "Tune kya kar daala mar gayi main mit gayi main",
+          "indian": "Dha Ni Sa' Pa Dha Ni ma Pa Dha Ga ma Pa"
+        },
+        {
+          "lyrics": "Ho ji haan ji ho gayi main",
+          "indian": "Re Ga ma Ga Sa Re Ga Re ni Sa Re"
+        },
+        {
+          "lyrics": "Teri deewani deewani",
+          "indian": "Sa' Ni Pa Dha Ni: ma Pa Dha"
+        },
+        {
+          "lyrics": "Teri deewani deewani",
+          "indian": "Sa' Ni Pa Dha Ni: ma Pa Dha"
+        },
+        {
+          "lyrics": "Tune kya kar daala mar gayi main mit gayi main",
+          "indian": "Dha Ni Sa' Pa Dha Ni ma Pa Dha Ga ma Pa"
+        },
+        {
+          "lyrics": "Ho ji haan ji ho gayi main",
+          "indian": "Re Ga ma Ga Sa Re Ga Re ni Sa Re"
+        },
+        {
+          "lyrics": "Teri deewani deewani",
+          "indian": "Sa' Ni Pa Dha Ni: ma Pa Dha"
+        },
+        {
+          "lyrics": "Teri deewani deewani",
+          "indian": "Sa' Ni Pa Dha Ni: ma Pa Dha"
+        },
+        {
+          "lyrics": "Ishq junoon jab had se badh jaaye",
+          "indian": "Dha Dha Dha Dha Dha Dha Ni Dha Ni Pa Dha Pa Sa' Ni"
+        },
+        {
+          "lyrics": "Ishq junoon jab had se badh jaaye",
+          "indian": "Dha Dha Dha Dha Dha Dha Ni Dha Ni Pa Dha Pa Sa' Ni"
+        },
+        {
+          "lyrics": "Hans te hans te aashiq sooli chadh jaaye",
+          "indian": "Sa' Ni Dha Ni Dha Pa Dha Pa ma Pa ma Ga Re Ga Re Dha Dha"
+        },
+        {
+          "lyrics": "Ishq ka jaadu sar chadhkar bole",
+          "indian": "Dha Dha Dha Dha Dha Dha Ni Dha Ni Pa Dha Pa Sa' Ni"
+        },
+        {
+          "lyrics": "Ishq ka jaadu sar chadhkar bole",
+          "indian": "Dha Dha Dha Dha Dha Dha Ni Dha Ni Pa Dha Pa Sa' Ni"
+        },
+        {
+          "lyrics": "Khoob laga lo pehre raste Rab khole",
+          "indian": "Sa' Ni Dha Ni Dha Pa Dha Pa ma Pa ma Ga Re Ga Re Dha Dha"
+        },
+        {
+          "lyrics": "Yahi ishq di marzi hai",
+          "indian": "Pa Ni Ni: Ni Ni Ni Sa' Ni Sa' Dha"
+        },
+        {
+          "lyrics": "Yahi Rab di marzi hai",
+          "indian": "Dha Dha Sa': Ni Dha Pa ma Pa Dha: ."
+        },
+        {
+          "lyrics": "Yahi ishq di marzi hai",
+          "indian": "Pa Ni Ni: Ni Ni Ni Sa' Ni Sa' Dha"
+        },
+        {
+          "lyrics": "Yahi Rab di marzi hai",
+          "indian": "Dha Dha Sa': Ni Dha Pa ma Pa Dha: ."
+        },
+        {
+          "lyrics": "Tere bin jeena kaisa",
+          "indian": "Pa Ni Ni: Ni: Ni: Ni Sa' Ni Sa' Ni Dha"
+        },
+        {
+          "lyrics": "Haan khudgarzi hai",
+          "indian": "Sa': Ni Dha Pa ma Pa Dha: ."
+        },
+        {
+          "lyrics": "Tune kya kar daala mar gayi main mit gayi main",
+          "indian": "Dha Ni Sa' Pa Dha Ni ma Pa Dha Ga ma Pa"
+        },
+        {
+          "lyrics": "Ho ji haan ji ho gayi main",
+          "indian": "Re Ga ma Ga Sa Re Ga Re ni Sa Re"
+        },
+        {
+          "lyrics": "Teri deewani deewani",
+          "indian": "Sa' Ni Pa Dha Ni: ma Pa Dha"
+        },
+        {
+          "lyrics": "Teri deewani deewani",
+          "indian": "Sa' Ni Pa Dha Ni: ma Pa Dha"
+        },
+        {
+          "lyrics": "Teri deewani deewani",
+          "indian": "Sa' Ni Pa Dha Ni: ma Pa Dha"
+        },
+        {
+          "lyrics": "Teri deewani deewani",
+          "indian": "Sa' Ni Pa Dha Ni: ma Pa Dha"
+        }
+      ]
+    }
+  ],
+  "description": "Released in Kailash Kher's debut studio album 'Kailasa', 'Teri Deewani' is a soul-stirring Sufi-rock masterpiece that bridges traditional devotional fervor with modern pop arrangements. Kailash Kher's raw, passionate vocals and the evocative folk-infused melody create an atmosphere of intense longing and absolute spiritual surrender.",
+  "trivia": [
+    "The song propelled Kailash Kher to international fame, establishing his unique genre of Sufi-rock fusion.",
+    "Despite not being tied to a Bollywood film at release, the track became a massive cultural phenomenon across South Asia.",
+    "The composition incorporates elements of Indian folk and semi-classical music, heavily anchored in the emotional aesthetics of the Bhakti and Sufi traditions.",
+    "Kailash Kher has often stated that the vocals for the song were recorded in a state of deep emotional and spiritual trance."
+  ],
+  "meaning": {
+    "coreTheme": "The song explores the theme of 'Ishq-e-Haqiqi' or divine love, portraying the soul as a devoted lover completely consumed by the madness and beauty of the divine. It captures the painful yet ecstatic journey of losing one's ego and worldly identity in the presence of the beloved.",
+    "lyricSymbolism": "The lyrics use rich Sufi and mystical metaphors, equating the lover's obsession to a form of holy madness ('Deewani'). Phrases invoking silence, whispers of the heart, and the burning away of self-doubt symbolize the ultimate purification of the soul through love."
+  },
+  "musicxml": "musicxml/teri-deewani.musicxml"
+}
